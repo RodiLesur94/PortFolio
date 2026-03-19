@@ -1,0 +1,50 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #ffe0a1;
+  color: #013220;
+}
+
+header h1 {
+  font-weight: bold;
+}
+
+footer {
+  margin-top: 2rem;
+}
+
+.btn-success {
+  background-color: #1b7a3d;
+  border: none;
+}
+
+.btn-success:hover {
+  background-color: #155c2e;
+}
+
+/* ----- Animations initiales ----- */
+section, .project-card, #hero, .skills-list li {
+  opacity: 0;
+  transform: translateY(30px) scale(0.95);
+}
+
+/* ----- Transition pour fade + translate + scale ----- */
+.visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  transition: all 0.8s ease-out;
+}
+
+/* ----- Compétences ----- */
+.skills-list li {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.5s ease-out;
+}
+
+/* ----- Boutons au hover ----- */
+.btn, button {
+  transition: transform 0.3s, background 0.3s;
+}
+.btn:hover, button:hover {
+  transform: scale(1.15);
+}

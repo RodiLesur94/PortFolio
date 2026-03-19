@@ -1,0 +1,222 @@
+/* ----- Couleurs principales ----- */
+:root {
+  --vert-fonce: #013220;
+  --vert: #1b7a3d;
+  --vert-clair: #9be59b;
+  --beige: #ffe8bb;
+  --blanc: #ffffff;
+}
+
+/* ----- Base ----- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: var(--beige);
+  color: var(--vert-fonce);
+  line-height: 1.6;
+}
+
+/* ----- Navigation ----- */
+header {
+  background: var(--vert-fonce);
+  color: var(--blanc);
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h1 {
+  font-size: 1.5rem;
+}
+
+nav h1 span {
+  color: var(--vert-clair);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav ul li a {
+  color: var(--blanc);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: var(--vert-clair);
+}
+
+#hero {
+  background: linear-gradient(135deg, var(--vert-fonce), var(--vert));
+  color: var(--blanc);
+  text-align: center;
+  padding: 6rem 2rem;
+}
+
+.hero-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero-content p {
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+.btn {
+  background: var(--vert-clair);
+  color: var(--vert-fonce);
+  padding: 0.8rem 1.5rem;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+  background: var(--blanc);
+  transform: scale(1.05);
+}
+
+/* ----- Sections générales ----- */
+section {
+  padding: 4rem 2rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: var(--vert);
+}
+
+/* ----- À propos ----- */
+#about {
+  background: var(--blanc);
+  border-radius: 10px;
+  padding: 3rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ----- Projets ----- */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.project-card {
+  background: var(--blanc);
+  padding: 1.5rem;
+  border-left: 6px solid var(--vert);
+  border-radius: 10px;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.project-card:hover {
+  background: var(--vert-clair);
+  transform: scale(1.05);
+}
+
+/* ----- Compétences ----- */
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.skills-list li {
+  background: var(--vert);
+  color: var(--blanc);
+  padding: 0.7rem 1.2rem;
+  border-radius: 20px;
+}
+
+/* ----- Contact ----- */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 600px;
+  margin: auto;
+}
+
+input, textarea {
+  background: var(--beige);
+  border: 2px solid var(--vert);
+  padding: 1rem;
+  border-radius: 10px;
+  color: var(--vert-fonce);
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: var(--vert-clair);
+}
+
+button {
+  background: var(--vert);
+  border: none;
+  padding: 1rem;
+  border-radius: 10px;
+  color: var(--blanc);
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: var(--vert-fonce);
+}
+
+/* ----- Footer ----- */
+footer {
+  text-align: center;
+  padding: 2rem;
+  background: var(--vert-fonce);
+  color: var(--beige);
+  font-size: 0.9rem;
+}
+
+.visible {
+  opacity: 1;
+  transform: translateY(0);
+  transition: all 0.8s ease;
+}
+
+section, .project-card, #hero {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+.skills-list {
+  list-style: none;
+  padding-left: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.skills-list li {
+  background: var(--vert-clair);
+  color: var(--vert-fonce);
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  font-weight: 500;
+}

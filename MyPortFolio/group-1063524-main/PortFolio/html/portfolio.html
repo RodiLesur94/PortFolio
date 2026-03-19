@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio - Mon Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Mon Portfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">À propos</a></li>
+          <li class="nav-item"><a class="nav-link active" href="portfolio.html">Portfolio</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Portfolio Cards -->
+  <section class="container my-5">
+    <h2 class="text-center text-success mb-4">Mes Projets</h2>
+    <div class="row">
+      
+      <!-- Projet 1 -->
+      <div class="col-md-4 mb-4">
+        <div class="card project-card">
+          <img src="../images/Logo_QPUC_2016.jpg" class="card-img-top" alt="Projet 1">
+          <div class="card-body">
+            <h5 class="card-title">Projet 1</h5>
+            <p class="card-text">Mini Quiz Python</p>
+            <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#project1Modal">Détails</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Projet 2 -->
+      <div class="col-md-4 mb-4">
+        <div class="card project-card">
+          <img src="../images/quotidien-robots-humanoides-multifonctions-ga.jpg" class="card-img-top" alt="Projet 2">
+          <div class="card-body">
+            <h5 class="card-title">Projet 2</h5>
+            <p class="card-text">Configuration Bash</p>
+            <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#project2Modal">Détails</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Projet 3 -->
+      <div class="col-md-4 mb-4">
+        <div class="card project-card">
+          <img src="../images/Juste-Prix-1024x751.jpg" class="card-img-top" alt="Projet 3">
+          <div class="card-body">
+            <h5 class="card-title">Projet 3</h5>
+            <p class="card-text">Jeu Juste Prix Python</p>
+            <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#project3Modal">Détails</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Modals -->
+
+  <!-- Modal Projet 1 -->
+  <div class="modal fade" id="project1Modal" tabindex="-1" aria-labelledby="project1ModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="project1ModalLabel">Projet 1 : Mini Quiz Python</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+        </div>
+        <div class="modal-body">
+          <p><strong>Mini-description :</strong> Création d’un mini-quiz interactif en Python pour tester les connaissances.</p>
+          <p><strong>Temps passé :</strong> 10 heures</p>
+          <p><strong>Lien GitHub :</strong> <a href="https://rendu-git.etna-alternance.net/module-10131/activity-53987/group-1059972" target="_blank">Voir le dépôt</a></p>
+          <p><strong>Compétences acquises :</strong> Programmation Python, logique conditionnelle, gestion des inputs utilisateurs</p>
+          <p><strong>Langages utilisés :</strong> Python</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Projet 2 -->
+  <div class="modal fade" id="project2Modal" tabindex="-1" aria-labelledby="project2ModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="project2ModalLabel">Projet 2 : Configuration Bash</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+        </div>
+        <div class="modal-body">
+          <p><strong>Mini-description :</strong> Script d’automatisation pour configurer un environnement de travail.</p>
+          <p><strong>Temps passé :</strong> 8 heures</p>
+          <p><strong>Lien GitHub :</strong> <a href="https://rendu-git.etna-alternance.net/module-10132/activity-54125/group-1060117" target="_blank">Voir le dépôt</a></p>
+          <p><strong>Compétences acquises :</strong> Bash, automatisation, gestion de fichiers et permissions</p>
+          <p><strong>Langages utilisés :</strong> Bash</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Projet 3 -->
+  <div class="modal fade" id="project3Modal" tabindex="-1" aria-labelledby="project3ModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="project3ModalLabel">Projet 3 : Jeu Juste Prix Python</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+        </div>
+        <div class="modal-body">
+          <p><strong>Mini-description :</strong> Jeu “Juste Prix” développé en Python pour apprendre la logique et les conditions.</p>
+          <p><strong>Temps passé :</strong> 12 heures</p>
+          <p><strong>Lien GitHub :</strong> <a href="https://rendu-git.etna-alternance.net/module-10132/activity-54129/group-1062722
+" target="_blank">Voir le dépôt</a></p>
+          <p><strong>Compétences acquises :</strong> Python, gestion de variables, boucles et conditions</p>
+          <p><strong>Langages utilisés :</strong> Python</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fermer</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="text-center py-3 bg-dark text-white">
+    © 2025 - Mon Portfolio
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
